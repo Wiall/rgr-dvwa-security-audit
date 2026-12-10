@@ -1,0 +1,68 @@
+# Власні правила Semgrep: закривають хибнонегативи p/php, p/xss для виводу через $html і dvwaGuestbook().
+rules:
+  - id: dvwa-reflected-xss-html-sink
+    languages: [php]
+    severity: ERROR
+    message: >-
+      Дані користувача потрапляють у $html (виводиться без кодування у
+      dvwaHtmlEcho) — можливий Reflected XSS. Використовуйте
+      htmlspecialchars($v, ENT_QUOTES, 'UTF-8').
+    metadata:
+      cwe: ["CWE-79: Improper Neutralization of Input During Web Page Generation"]
+      owasp: ["A03:2021 - Injection"]
+      confidence: HIGH
+    mode: taint
+    pattern-sources:
+      - pattern-either:
+          - pattern: $_GET[...]
+          - pattern: $_POST[...]
+          - pattern: $_REQUEST[...]
+          - pattern: $_COOKIE[...]
+    pattern-sanitizers:
+      - pattern-either:
+          - pattern: htmlspecialchars(...)
+          - pattern: htmlentities(...)
+          - pattern: intval(...)
+          - pattern: (int) $X
+    pattern-sinks:
+      - patterns:
+          - pattern-inside: $html .= $SINK;
+          - pattern: $SINK
+
+  - id: dvwa-stored-xss-guestbook-output
+    languages: [php]
+    severity: ERROR
+    message: >-
+      Значення з БД (гостьова книга) конкатенується в HTML без кодування —
+      Stored XSS. Кодуйте вивід htmlspecialchars() незалежно від рівня безпеки.
+    metadata:
+      cwe: ["CWE-79: Improper Neutralization of Input During Web Page Generation"]
+      confidence: MEDIUM
+    mode: taint
+    pattern-sources:
+      - pattern: mysqli_fetch_row(...)
+      - pattern: mysqli_fetch_assoc(...)
+    pattern-sanitizers:
+      - pattern: htmlspecialchars(...)
+      - pattern: htmlentities(...)
+    pattern-sinks:
+      - patterns:
+          - pattern-inside: $guestbook .= $SINK;
+          - pattern: $SINK
+
+  - id: dvwa-unvalidated-include-parameter
+    languages: [php]
+    severity: ERROR
+    message: >-
+      Параметр запиту присвоюється змінній $file, яку vulnerabilities/fi/index.php
+      передає в include() — локальне/віддалене включення файлу. Застосуйте
+      білий список дозволених сторінок.
+    metadata:
+      cwe: ["CWE-98: Improper Control of Filename for Include/Require Statement"]
+      confidence: MEDIUM
+    patterns:
+      - pattern: $file = $_GET[...];
+      - pattern-not-inside: |
+          $file = $_GET[...];
+          ...
+          if (<... in_array($file, $ALLOWED, true) ...>) { ... }

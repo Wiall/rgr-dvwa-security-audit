@@ -1,0 +1,76 @@
+tool,rule,severity,cwe,location
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/codeql-analysis.yml:37
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/codeql-analysis.yml:45
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/codeql-analysis.yml:56
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/codeql-analysis.yml:70
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/docker-image.yml:13
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/docker-image.yml:16
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/docker-image.yml:19
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/docker-image.yml:22
+semgrep,run-shell-injection,ERROR,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/.github/workflows/docker-image.yml:29
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/pytest.yml:19
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/shiftleft-analysis.yml:19
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/shiftleft-analysis.yml:24
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/shiftleft-analysis.yml:33
+semgrep,github-actions-mutable-action-tag,WARNING,CWE-1357: Reliance on Insufficiently Trustworthy Component;CWE-353: Missing Support for Integrity Check,dvwa/.github/workflows/vulnerable.yml:30
+semgrep,dvwa-stored-xss-guestbook-output,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/dvwa/includes/dvwaPage.inc.php:625
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/instructions.php:26
+semgrep,phpinfo-use,ERROR,CWE-200: Exposure of Sensitive Information to an Unauthorized Actor,dvwa/phpinfo.php:8
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/api/src/HealthController.php:88
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/bac/source/low.php:22
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/bac/source/low.php:35
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/bac/source/low.php:79
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/bac/source/low.php:90
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/bac/source/medium.php:21
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/bac/source/medium.php:28
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/bac/source/medium.php:33
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/bac/source/medium.php:43
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/bac/source/medium.php:71
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/high.php:28
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/high.php:29
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/impossible.php:67
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/brute/source/low.php:12
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/low.php:21
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/low.php:22
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/medium.php:23
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/brute/source/medium.php:24
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/captcha/source/low.php:28
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/captcha/source/medium.php:28
+semgrep,echoed-request,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),dvwa/vulnerabilities/csp/source/jsonp.php:12
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/exec/source/high.php:26
+semgrep,tainted-exec,ERROR,CWE-94: Improper Control of Generation of Code ('Code Injection'),dvwa/vulnerabilities/exec/source/high.php:26
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/exec/source/high.php:30
+semgrep,tainted-exec,ERROR,CWE-94: Improper Control of Generation of Code ('Code Injection'),dvwa/vulnerabilities/exec/source/high.php:30
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/exec/source/high.php:34
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/exec/source/impossible.php:22
+semgrep,tainted-exec,ERROR,CWE-94: Improper Control of Generation of Code ('Code Injection'),dvwa/vulnerabilities/exec/source/impossible.php:22
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/exec/source/impossible.php:26
+semgrep,tainted-exec,ERROR,CWE-94: Improper Control of Generation of Code ('Code Injection'),dvwa/vulnerabilities/exec/source/impossible.php:26
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/exec/source/impossible.php:30
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/exec/source/medium.php:19
+semgrep,tainted-exec,ERROR,CWE-94: Improper Control of Generation of Code ('Code Injection'),dvwa/vulnerabilities/exec/source/medium.php:19
+semgrep,tainted-exec,WARNING,CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),dvwa/vulnerabilities/exec/source/medium.php:23
+semgrep,tainted-exec,ERROR,CWE-94: Improper Control of Generation of Code ('Code Injection'),dvwa/vulnerabilities/exec/source/medium.php:23
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/exec/source/medium.php:27
+semgrep,dvwa-unvalidated-include-parameter,ERROR,CWE-98: Improper Control of Filename for Include/Require Statement,dvwa/vulnerabilities/fi/source/high.php:4
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/fi/source/high.php:7
+semgrep,dvwa-unvalidated-include-parameter,ERROR,CWE-98: Improper Control of Filename for Include/Require Statement,dvwa/vulnerabilities/fi/source/impossible.php:4
+semgrep,dvwa-unvalidated-include-parameter,ERROR,CWE-98: Improper Control of Filename for Include/Require Statement,dvwa/vulnerabilities/fi/source/low.php:4
+semgrep,dvwa-unvalidated-include-parameter,ERROR,CWE-98: Improper Control of Filename for Include/Require Statement,dvwa/vulnerabilities/fi/source/medium.php:4
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/sqli/source/medium.php:21
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/sqli/source/medium.php:43
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/sqli_blind/source/high.php:11
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/sqli_blind/source/high.php:33
+semgrep,tainted-sql-string,ERROR,CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),dvwa/vulnerabilities/sqli_blind/source/medium.php:34
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_help.php:20
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_help.php:22
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source.php:63
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source.php:67
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source.php:68
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source_all.php:14
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source_all.php:18
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source_all.php:22
+semgrep,tainted-filename,WARNING,CWE-918: Server-Side Request Forgery (SSRF),dvwa/vulnerabilities/view_source_all.php:26
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/xss_r/source/high.php:11
+semgrep,dvwa-reflected-xss-html-sink,ERROR,CWE-79: Improper Neutralization of Input During Web Page Generation,dvwa/vulnerabilities/xss_r/source/medium.php:11
+gitleaks,generic-api-key,-,CWE-798,dvwa/vulnerabilities/csrf/help/help.php:54
